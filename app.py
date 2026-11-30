@@ -51,7 +51,7 @@ from mikro.api.schema import (
     ValueRelation,
 )
 from mikro.arkitekt.specs import LabelMask, PathAnnotation, SingleChannelVolume
-from mikro.arkitekt.widgets import overlapping
+from mikro.arkitekt.widgets import lenses_related_to
 
 from path_sam import geometry
 from path_sam.cache import Lru, VoxelCache
@@ -282,7 +282,7 @@ def upload_mesh(
 @app.action(name="Segment Anything Along Path", collections=COLLECTIONS, concurrency="serial")
 def segment_anything_along_path(
     path: Annotated[PathAnnotation, Description("The PATH to segment along: a rough tracing is enough")],
-    lens: Annotated[SingleChannelVolume, overlapping("path"), Description("The channel the structure is stained in")],
+    lens: Annotated[SingleChannelVolume, lenses_related_to("path"), Description("The channel the structure is stained in")],
     radius_um: Annotated[float, Description("How far from the path the structure may reach")] = 1.5,
     model: Annotated[SamModel, Description("The micro-sam model: light microscopy, EM organelles or plain SAM")] = SamModel.VIT_B_LM,
     field_um: Annotated[
