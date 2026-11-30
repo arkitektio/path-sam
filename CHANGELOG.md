@@ -2,6 +2,19 @@
 
 <!-- version list -->
 
+## v0.3.0 (2026-11-30)
+
+### Bug Fixes
+
+- Runs on mikro 15.2
+  ([`de47c60`](https://github.com/arkitektio/path-sam/commit/de47c607217171df2fe41b324004959e82c8fde9))
+
+### Features
+
+- The lens picker uses lenses_related_to
+  ([`d1799eb`](https://github.com/arkitektio/path-sam/commit/d1799eb0e430282fdf1a7a6e0c1aa7674f13745d))
+
+
 ## v0.2.14 (2026-11-24)
 
 ### Bug Fixes
