@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.3.1 (2026-12-18)
+
+### Bug Fixes
+
+- Derived outputs carry a key, on arkitekt 19.9, rekuest 19.7 and mikro 16.2
+  ([`586b716`](https://github.com/arkitektio/path-sam/commit/586b716c1c861db096ba988b707abceb904a22a2))
+
+
 ## v0.3.0 (2026-11-30)
 
 ### Bug Fixes

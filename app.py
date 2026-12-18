@@ -60,7 +60,7 @@ from path_sam.sam import MODEL_TYPES, MicroSam, load_predictor
 from mikro.scalars import DerivationKey
 
 # The version of the app. A release is the commit tagged with it (v1.2.3).
-__version__ = "0.3.0"
+__version__ = "0.3.1"
 
 
 @dataclass
